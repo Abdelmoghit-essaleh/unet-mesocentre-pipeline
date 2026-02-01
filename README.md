@@ -89,6 +89,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 **Abdelmoghit ESSALEH** · **Soukaina IDIKANE**  
 GitHub: [@Abdelmoghit-essaleh](https://github.com/Abdelmoghit-essaleh)
+GitHUB: [@idikanesouka97-byte](https://github.com/idikanesouka97-byte)
 
 ---
 
