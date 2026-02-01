@@ -1,0 +1,9 @@
+__pycache__/
+*.pth
+*.pt
+data/
+*.png
+*.jpg
+.vscode/
+output/
+logs/
